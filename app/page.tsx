@@ -3057,7 +3057,11 @@ const classificacoesData = {
     ],
   };
   
-function cellClass(coluna, valor, linhas = []) {
+  function cellClass(
+    coluna: string,
+    valor: string | number,
+    linhas: (string | number)[][] = []
+  ) {
   if (coluna === "PONTUAÇÃO TOTAL") {
     const pontos = linhas.map(l => Number(l[12]));
     const max = Math.max(...pontos);
